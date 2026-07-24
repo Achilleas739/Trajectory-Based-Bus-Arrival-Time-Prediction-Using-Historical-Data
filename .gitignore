@@ -1,0 +1,77 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# Data files
+# =========================
+*.csv
+*.txt
+*.joblib
+*.pkl
+*.pickle
+*.xls
+*.xlsx
+*.pptx
+*.geojson
+*.xml
+
+# Keep requirements
+!requirements.txt
+
+# =========================
+# Models
+# =========================
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# =========================
+# Reports
+# =========================
+Report/
+Reports/
+logs/
+
+# LaTeX/BibTeX
+*.tex
+*.bib
+*.ris
+*.aux
+*.bbl
+*.blg
+*.log
+*.lof
+*.lot
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# =========================
+# Obsidian
+# =========================
+.obsidian/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
